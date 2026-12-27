@@ -61,7 +61,7 @@ function CodeBlock({
 
 
   return (
-    <div className="my-5 overflow-hidden rounded-2xl border border-neutral-800 bg-[#0d1117]">
+    <div className="my-5 w-full min-w-0 max-w-full overflow-hidden rounded-2xl border border-neutral-800 bg-[#0d1117]">
 
       {/* CODE HEADER */}
 
@@ -99,7 +99,7 @@ function CodeBlock({
 
       {/* CODE */}
 
-      <div className="overflow-x-auto">
+      <div className="max-w-full overflow-x-auto overscroll-x-contain">
 
         <SyntaxHighlighter
           language={
@@ -135,7 +135,7 @@ export function MarkdownMessage({
   content,
 }: MarkdownMessageProps) {
   return (
-    <div className="markdown-message text-sm leading-7">
+    <div className="markdown-message min-w-0 max-w-full break-words text-sm leading-7">
 
       <ReactMarkdown
         remarkPlugins={[
@@ -368,7 +368,7 @@ export function MarkdownMessage({
 
             return (
               <code
-                className="rounded-md bg-muted px-1.5 py-0.5 font-mono text-[0.9em]"
+                className="break-all rounded-md bg-muted px-1.5 py-0.5 font-mono text-[0.9em]"
                 {...props}
               >
                 {children}
